@@ -41,6 +41,8 @@ NFL teams have a fixed salary cap, so every dollar spent on one player is a doll
 
 ![Career length by position](figures/career_length_by_position.png)
 
+The full analysis is in [the notebook](notebooks/nfl_position_value.ipynb), in three parts: data cleaning and EDA, prediction, and inference.
+
 ## Data
 
 - Source: [nflverse](https://github.com/nflverse), loaded with the `nflreadpy` Python package
@@ -66,9 +68,13 @@ NFL teams have a fixed salary cap, so every dollar spent on one player is a doll
 ## Repository
 
 ```
+notebooks/nfl_position_value.ipynb    Full analysis: cleaning and EDA, prediction, inference
 figures/                              Charts from the analysis
 report/nfl_position_value_slides.pdf  Final presentation (PDF; .pptx also included)
+requirements.txt                      Python packages
 ```
+
+To reproduce, run `pip install -r requirements.txt` and then run the notebook top to bottom. It downloads the nflverse data itself, so no data files are needed.
 
 ---
 **Alex Burgos** · Data Science, University of Oregon · [LinkedIn](https://www.linkedin.com/in/alex-burgos-517aa234b) · [More projects](https://github.com/alexburgos919-sudo)
